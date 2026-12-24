@@ -1,9 +1,8 @@
 {
  "name": "Раскрой досок",
- "short_name": "Раскрой",
+ "short_name": "Доски",
  "description": "Раскрой досок с наименьшим остатком",
  "lang": "ru",
- "id": "./",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
